@@ -1,0 +1,2 @@
+# Automated_Classification_of_Vortex_Flow_Regimes_Using_Physics-Informed_Machine_Learning
+A physics-informed machine learning system that automatically classifies vortex flow regimes (free vs forced) using geometric, rotational, and deformation-based features. Trained with Logistic Regression, SVM, Random Forest, LightGBM, XGBoost, CatBoost and a PyTorch MLP, achieving 99% accuracy with full SHAP interpretability.
